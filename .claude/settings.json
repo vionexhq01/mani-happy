@@ -1,0 +1,12 @@
+{
+  "project": {
+    "name": "Mani Happy",
+    "description": "Banking & Insurance Referral Platform — Lead qualification, partner routing, and application tracking"
+  },
+  "env": {
+    "COMPANY": "ManiHappy",
+    "DEFAULT_LANG": "th",
+    "SECONDARY_LANG": "en",
+    "PRODUCT_TYPE": "fintech-lead-platform"
+  }
+}
